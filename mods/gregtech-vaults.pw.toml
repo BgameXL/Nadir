@@ -1,0 +1,13 @@
+name = "GregTech Vaults"
+filename = "gregtech-vaults-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5f4b252dd5756cba0a1581dc0eabdb4aa6418adf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8116613
+project-id = 1528586

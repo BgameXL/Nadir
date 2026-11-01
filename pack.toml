@@ -1,0 +1,13 @@
+name = "GT Name"
+author = "Bgame"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "bd080b25a17f9773fd868705f1267cd1a601b35d0034a2e73695d54c24777a7a"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"
