@@ -117,8 +117,12 @@ file = "kubejs/config/common.properties"
 hash = "f48123e9fe9cbf5e03e14246e82e78ad929a0708cc5c58b5ac871adc5a9a7e9d"
 
 [[files]]
-file = "kubejs/startup_scripts/example.js"
-hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
+file = "kubejs/server_scripts/multiblock.js"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "kubejs/server_scripts/remove.js"
+hash = "a0efcdbfad626e835b196ea30e38d188667d9b25a2adafbe14df55e1d287eeab"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
