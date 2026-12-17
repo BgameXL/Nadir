@@ -93,6 +93,10 @@ file = "config/sophisticatedcore-common.toml"
 hash = "fd5dfc4ae058c89fcc94df8dbb11bed73dd8b08d4985776670b2b69df39ee8cf"
 
 [[files]]
+file = "docs/DISENO.md"
+hash = "69a7837f5de5ce93c9b5e5828f1f7aa553d4950bb1197b3a2ed7af9c973c6240"
+
+[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
@@ -115,6 +119,10 @@ hash = "3186ba9da053b73d1fd7d89e337c13c6061ca8d23902ff5a357dfcc4fe1bddff"
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f48123e9fe9cbf5e03e14246e82e78ad929a0708cc5c58b5ac871adc5a9a7e9d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/world_preset/normal.json"
+hash = "179239467163a1294575c34b6f6b71bb2828caa0e46456f55a9451e512874f3b"
 
 [[files]]
 file = "kubejs/server_scripts/multiblock.js"
@@ -197,14 +205,4 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "ca4411ac6d8a9a892948bb63cd0ba52ae5523ca5e257632d6ae8c933b660c5ee"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-backpacks.pw.toml"
-hash = "446f8c2fc08aeb3375c9edc16f7a83c3f04dc1e31b4f07c06233b2a0978b164f"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-core.pw.toml"
-hash = "03b55b90a7d504904f4062d7a3b84eb4f9ef3866413cb8bc8bc11157594b33f1"
 metafile = true
