@@ -1,4 +1,4 @@
-name = "GT Name"
+name = "Nadir"
 author = "Bgame"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4efcbc8eb85249cb85df02d513d7c2af4b9d7ee9e83fb143191c2326fb750ea6"
+hash = "11fb055c30fa4d95bfdffedf173d0303a33467e6684ed4e4557e7b1713b474a7"
 
 [versions]
 forge = "47.4.28"

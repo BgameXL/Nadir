@@ -82,7 +82,7 @@ hash = "501a44187216dbc174559eed06013476b7ed3d5d02d18a8d8993f0342a105092"
 
 [[files]]
 file = "docs/DISENO.md"
-hash = "955fafab19b3fce4cdff93cf9bdc27766c5a1c76dc107697552169b727a12b87"
+hash = "e04fdd9a28e983687bd75d8aa6aaab2c25d4dbcdadf577c4bdedd7d2ee45acd3"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -95,6 +95,10 @@ hash = "3186ba9da053b73d1fd7d89e337c13c6061ca8d23902ff5a357dfcc4fe1bddff"
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f48123e9fe9cbf5e03e14246e82e78ad929a0708cc5c58b5ac871adc5a9a7e9d"
+
+[[files]]
+file = "kubejs/server_scripts/dead_world.js"
+hash = "f4b8356f60d6942d21c9fa68c0b58debce415401bf9a92bb42bea35998986e1a"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
