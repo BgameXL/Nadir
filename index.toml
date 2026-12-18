@@ -42,7 +42,7 @@ hash = "4d2c41b3b594c7498f3ff65c54e0f7c014ff2e68fa5756cc03cc29ee5ed98052"
 
 [[files]]
 file = "config/gtceu.yaml"
-hash = "69c65c0d019b08a470e597ee6ac81f5d9b7328c3a4acc8404faff52dea9f378b"
+hash = "8b1e3ee60a80e48fbe40db601b89cf464c412024144a035f89c2a260e6b7fe29"
 
 [[files]]
 file = "config/gtceuterminals.yaml"
@@ -81,32 +81,12 @@ file = "config/moldraw.yaml"
 hash = "501a44187216dbc174559eed06013476b7ed3d5d02d18a8d8993f0342a105092"
 
 [[files]]
-file = "config/sophisticatedbackpacks-common.toml"
-hash = "b377e97ca3d8ae8560448b92ab820872d7c11bef0ca52dcf3f4901b44c6ddca7"
-
-[[files]]
-file = "config/sophisticatedcore-client.toml"
-hash = "4d77564fb4509f9ee615aab4d07a0d524dc63b6671c8afdb60b194f8529bac65"
-
-[[files]]
-file = "config/sophisticatedcore-common.toml"
-hash = "fd5dfc4ae058c89fcc94df8dbb11bed73dd8b08d4985776670b2b69df39ee8cf"
+file = "docs/DISENO.md"
+hash = "880d73c8af67ddd70b72b784784d63710e29292f37ae0570e2da9b8d6dad2793"
 
 [[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/block/example_block.png"
-hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/example_item.png"
-hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
-
-[[files]]
-file = "kubejs/client_scripts/example.js"
-hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
 
 [[files]]
 file = "kubejs/config/client.properties"
@@ -115,14 +95,6 @@ hash = "3186ba9da053b73d1fd7d89e337c13c6061ca8d23902ff5a357dfcc4fe1bddff"
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f48123e9fe9cbf5e03e14246e82e78ad929a0708cc5c58b5ac871adc5a9a7e9d"
-
-[[files]]
-file = "kubejs/server_scripts/multiblock.js"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "kubejs/server_scripts/remove.js"
-hash = "a0efcdbfad626e835b196ea30e38d188667d9b25a2adafbe14df55e1d287eeab"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -150,6 +122,11 @@ hash = "a74b2d65c286896335b454f61f18be630d0f13767626ebb118584907d1d37112"
 metafile = true
 
 [[files]]
+file = "mods/emi.pw.toml"
+hash = "09455e81afb0af9383c906f8b48854c1a037ccd26cf7edcecc9685ebb8233e39"
+metafile = true
+
+[[files]]
 file = "mods/gregtech-molecule-drawings.pw.toml"
 hash = "e2b3189f3ed4b5f0379a47c19723e896f11a3977d25ad79b473e3fa9339d4959"
 metafile = true
@@ -162,6 +139,11 @@ metafile = true
 [[files]]
 file = "mods/gregtechceu-modern.pw.toml"
 hash = "7ce907dafa5ddfd25353cbdd258559f04db20c152f5228f10486d1436c6634d4"
+metafile = true
+
+[[files]]
+file = "mods/gregtechmodern-food-option.pw.toml"
+hash = "8c887ade4947cd227865b28ae0ebe6ad50e9486abf6d94332caa8ef12e7acd7c"
 metafile = true
 
 [[files]]
@@ -197,14 +179,4 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "ca4411ac6d8a9a892948bb63cd0ba52ae5523ca5e257632d6ae8c933b660c5ee"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-backpacks.pw.toml"
-hash = "446f8c2fc08aeb3375c9edc16f7a83c3f04dc1e31b4f07c06233b2a0978b164f"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-core.pw.toml"
-hash = "03b55b90a7d504904f4062d7a3b84eb4f9ef3866413cb8bc8bc11157594b33f1"
 metafile = true
