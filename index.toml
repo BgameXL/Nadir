@@ -82,7 +82,7 @@ hash = "501a44187216dbc174559eed06013476b7ed3d5d02d18a8d8993f0342a105092"
 
 [[files]]
 file = "docs/DISENO.md"
-hash = "880d73c8af67ddd70b72b784784d63710e29292f37ae0570e2da9b8d6dad2793"
+hash = "955fafab19b3fce4cdff93cf9bdc27766c5a1c76dc107697552169b727a12b87"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -124,6 +124,21 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "09455e81afb0af9383c906f8b48854c1a037ccd26cf7edcecc9685ebb8233e39"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "efa75ee4aae90dea11316b6e61aecaf9433eeb3d0821f78b4eca41acbbd73e8f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "7b2cc450f553b82439ae9422b8c2b4406dae1af3c48f7ce791a3576acff1d122"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "efda76423b21f9bfab4ad8d0411f0b06a199ab7e3e12ca16dc0586c1828b8f07"
 metafile = true
 
 [[files]]
@@ -177,6 +192,26 @@ hash = "c17b9de2050b52f12368cea16836e8c6ac43be9683b2fc4755a9b3d4a60fa67b"
 metafile = true
 
 [[files]]
+file = "mods/obsidianui.pw.toml"
+hash = "578fdf1fbe1f0b67ecf3848ecac8708a34252329d774101cbc68f4640a1732a6"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "ca4411ac6d8a9a892948bb63cd0ba52ae5523ca5e257632d6ae8c933b660c5ee"
+metafile = true
+
+[[files]]
+file = "mods/ryoamiclights.pw.toml"
+hash = "585ee040b35bb296ea75de7fccbe0060b6ae76b4bdace90a0e3453c1b56ce19e"
+metafile = true
+
+[[files]]
+file = "mods/sgjourney.pw.toml"
+hash = "b47b8e3d42d493ba3211dc1b36efc78598904b8416d5ca42416af54d7995610e"
+metafile = true
+
+[[files]]
+file = "mods/true-darkness-forge-updated-fork.pw.toml"
+hash = "4e783ca2336af03823a355e60c72f3e8d743ae9e5936d314adf43113adeb618a"
 metafile = true

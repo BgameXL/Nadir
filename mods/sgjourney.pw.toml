@@ -1,0 +1,13 @@
+name = "Stargate Journey"
+filename = "sgjourney-1.20.1-0.6.55.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5c68c05bb344c2e2d94283934d5b6163c070cf57"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9764343
+project-id = 689083
