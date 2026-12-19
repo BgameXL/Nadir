@@ -82,7 +82,7 @@ hash = "501a44187216dbc174559eed06013476b7ed3d5d02d18a8d8993f0342a105092"
 
 [[files]]
 file = "docs/DISENO.md"
-hash = "1f489e0353ed54e36d6e0596232b0dc880f056507ff8263522549e8ea3fb0d1e"
+hash = "092640d6c138f3b10ec2ab6c4c500aa50c1cb7de80071cd1c43f28afd033f15c"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -97,16 +97,24 @@ file = "kubejs/config/common.properties"
 hash = "f48123e9fe9cbf5e03e14246e82e78ad929a0708cc5c58b5ac871adc5a9a7e9d"
 
 [[files]]
-file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
-hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+file = "kubejs/data/nadir/forge/biome_modifier/dead_trees.json"
+hash = "ce53d53ff6dd01e60fa2f6cc22ac1a088844d6ffb4eb3c006677831d07787e9d"
+
+[[files]]
+file = "kubejs/data/nadir/worldgen/configured_feature/dead_tree.json"
+hash = "d9ae81d334fd64391f3096c9e3c17cb400d4d14cbd165dc7941412e20b953554"
+
+[[files]]
+file = "kubejs/data/nadir/worldgen/placed_feature/dead_tree.json"
+hash = "ad02a3943a422d77bc65c783139c37accdf39a0de00e6fca9c6ec5a3416cfe14"
 
 [[files]]
 file = "kubejs/server_scripts/nadir_world.js"
-hash = "641e5bc65c32e651391e61a1af71273504e49e22cd0bd0ea2e4c4a26b36777f3"
+hash = "e491da9b28ccc623fd1cd1837f5f1782ca7a4ffc0a78d23cf887d2b458583d14"
 
 [[files]]
-file = "kubejs/startup_scripts/dead_world.js"
-hash = "7e382927ebe9237cb0cdbeb356eb707a2bbe312e3fa3a3309ae8edb4a95021c2"
+file = "kubejs/startup_scripts/nadir_world.js"
+hash = "5ee7a948efd00aaf31070fd8e53b1134968faf51c384e3a1ac8e428ced472e6d"
 
 [[files]]
 file = "mods/appleskin.pw.toml"

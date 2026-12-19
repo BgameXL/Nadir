@@ -19,3 +19,11 @@ EntityEvents.spawned(event => {
         event.cancel()
     }
 })
+
+ServerEvents.tags('worldgen/biome', event => {
+    event.tags.keySet().forEach(id => {
+        if (id.namespace === 'minecraft' && id.path.startsWith('has_structure/')) {
+            event.removeAll(id)
+        }
+    })
+})
