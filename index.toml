@@ -82,7 +82,7 @@ hash = "501a44187216dbc174559eed06013476b7ed3d5d02d18a8d8993f0342a105092"
 
 [[files]]
 file = "docs/DISENO.md"
-hash = "e04fdd9a28e983687bd75d8aa6aaab2c25d4dbcdadf577c4bdedd7d2ee45acd3"
+hash = "1f489e0353ed54e36d6e0596232b0dc880f056507ff8263522549e8ea3fb0d1e"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -97,8 +97,16 @@ file = "kubejs/config/common.properties"
 hash = "f48123e9fe9cbf5e03e14246e82e78ad929a0708cc5c58b5ac871adc5a9a7e9d"
 
 [[files]]
-file = "kubejs/server_scripts/dead_world.js"
-hash = "f4b8356f60d6942d21c9fa68c0b58debce415401bf9a92bb42bea35998986e1a"
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/server_scripts/nadir_world.js"
+hash = "641e5bc65c32e651391e61a1af71273504e49e22cd0bd0ea2e4c4a26b36777f3"
+
+[[files]]
+file = "kubejs/startup_scripts/dead_world.js"
+hash = "7e382927ebe9237cb0cdbeb356eb707a2bbe312e3fa3a3309ae8edb4a95021c2"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
